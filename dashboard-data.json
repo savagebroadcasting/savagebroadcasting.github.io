@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-29 17:10",
- "generated_ts": 1795993817,
+ "generated": "2026-11-29 17:30",
+ "generated_ts": 1795995022,
  "stats": {
   "episodes_matches": 19700,
-  "titles_total": 0,
+  "titles_total": 520,
   "titles_by_type": {
-   "TV": 0,
-   "Movies": 0,
-   "Wrestling": 0,
-   "Blu-ray": 0
+   "TV": 127,
+   "Movies": 229,
+   "Wrestling": 116,
+   "Blu-ray": 48
   },
   "discs_today": 0,
   "discs_week": 0,
@@ -1133,7 +1133,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7645.1,
+   "used_gb": 7623.6,
    "total_gb": 11999.8,
    "pct": 64,
    "online": true
