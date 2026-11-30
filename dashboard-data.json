@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30 06:53",
- "generated_ts": 1796043201,
+ "generated": "2026-11-30 07:13",
+ "generated_ts": 1796044405,
  "stats": {
   "episodes_matches": 19703,
   "titles_total": 521,
@@ -10,13 +10,18 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 0,
-  "discs_week": 0,
-  "discs_month": 42,
-  "discs_alltime": 1007,
-  "discs_today_list": [],
-  "discs_week_list": [],
+  "discs_today": 1,
+  "discs_week": 1,
+  "discs_month": 43,
+  "discs_alltime": 1008,
+  "discs_today_list": [
+   "ALF S4D1"
+  ],
+  "discs_week_list": [
+   "ALF S4D1"
+  ],
   "discs_month_list": [
+   "ALF S4D1",
    "Family Ties S7D3",
    "Family Ties S7D4",
    "Punky Brewster S1D2",
@@ -75,6 +80,7 @@
    "ALF S3D2",
    "ALF S3D3",
    "ALF S3D4",
+   "ALF S4D1",
    "ALF S9D9",
    "Allied Powers: The World's Greatest Tag Teams D1",
    "Allied Powers: The World's Greatest Tag Teams D2",
@@ -1133,7 +1139,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7669.2,
+   "used_gb": 7673.2,
    "total_gb": 11999.8,
    "pct": 64,
    "online": true
