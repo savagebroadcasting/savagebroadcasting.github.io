@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30 08:53",
- "generated_ts": 1796050426,
+ "generated": "2026-11-30 09:13",
+ "generated_ts": 1796051632,
  "stats": {
   "episodes_matches": 19703,
   "titles_total": 521,
@@ -1110,48 +1110,17 @@
    "note": "22 items Claude can work now \u00b7 12 waiting on you (discs to rip + gaps)"
   },
   "disc_age": {
-   "alarm": 6,
+   "alarm": 0,
    "warn": 0,
-   "ok": 0,
-   "generated": "2026-11-29 09:00",
-   "oldest": [
-    {
-     "tag": "ALARM",
-     "days": 84,
-     "name": "_wrestling-review-staging"
-    },
-    {
-     "tag": "ALARM",
-     "days": 57,
-     "name": "_from-1t-20260911"
-    },
-    {
-     "tag": "ALARM",
-     "days": 50,
-     "name": "_scotthall-staging"
-    },
-    {
-     "tag": "ALARM",
-     "days": 48,
-     "name": "_wishlist-acquire"
-    },
-    {
-     "tag": "ALARM",
-     "days": 48,
-     "name": "_fp-s6-burned-backup"
-    },
-    {
-     "tag": "ALARM",
-     "days": 28,
-     "name": "_rescue"
-    }
-   ]
+   "ok": 4,
+   "generated": "2026-11-30 09:00",
+   "oldest": []
   }
  },
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7667.0,
+   "used_gb": 7672.7,
    "total_gb": 11999.8,
    "pct": 64,
    "online": true
