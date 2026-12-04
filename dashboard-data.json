@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04 08:49",
- "generated_ts": 1796395793,
+ "generated": "2026-12-04 09:09",
+ "generated_ts": 1796396998,
  "stats": {
   "episodes_matches": 19742,
   "titles_total": 521,
@@ -1061,7 +1061,7 @@
    "alarm": 0,
    "warn": 0,
    "ok": 0,
-   "generated": "2026-12-03 09:00",
+   "generated": "2026-12-04 09:00",
    "oldest": []
   }
  },
