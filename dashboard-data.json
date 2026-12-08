@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08 05:40",
- "generated_ts": 1796730054,
+ "generated": "2026-12-08 06:00",
+ "generated_ts": 1796731259,
  "stats": {
-  "episodes_matches": 20282,
+  "episodes_matches": 20286,
   "titles_total": 521,
   "titles_by_type": {
    "TV": 127,
@@ -10,12 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 1,
-  "discs_week": 7,
-  "discs_month": 7,
-  "discs_alltime": 1018,
+  "discs_today": 2,
+  "discs_week": 8,
+  "discs_month": 8,
+  "discs_alltime": 1019,
   "discs_today_list": [
-   "Superstore S3D2"
+   "Superstore S3D2",
+   "Superstore S3D3"
   ],
   "discs_week_list": [
    "Superstore S1D1",
@@ -24,7 +25,8 @@
    "Superstore S2D2",
    "Superstore S2D3",
    "Superstore S3D1",
-   "Superstore S3D2"
+   "Superstore S3D2",
+   "Superstore S3D3"
   ],
   "discs_month_list": [
    "Superstore S1D1",
@@ -33,7 +35,8 @@
    "Superstore S2D2",
    "Superstore S2D3",
    "Superstore S3D1",
-   "Superstore S3D2"
+   "Superstore S3D2",
+   "Superstore S3D3"
   ],
   "discs_alltime_list": [
    "100 Cartoon Classics S1D1",
@@ -657,6 +660,7 @@
    "Superstore S2D3",
    "Superstore S3D1",
    "Superstore S3D2",
+   "Superstore S3D3",
    "TNA Phenomenal- The Best of AJ Styles S1D1",
    "TNA Phenomenal- The Best of AJ Styles S1D2",
    "TNA Wrestling: Best of the X Division, Vol. 2 D1",
@@ -1088,7 +1092,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7742.1,
+   "used_gb": 7748.8,
    "total_gb": 11999.8,
    "pct": 65,
    "online": true
