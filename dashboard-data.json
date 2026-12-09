@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08 23:46",
- "generated_ts": 1796795175,
+ "generated": "2026-12-09 00:06",
+ "generated_ts": 1796796381,
  "stats": {
   "episodes_matches": 20354,
   "titles_total": 521,
@@ -10,22 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 10,
+  "discs_today": 0,
   "discs_week": 16,
   "discs_month": 16,
   "discs_alltime": 1027,
-  "discs_today_list": [
-   "Superstore S3D2",
-   "Superstore S3D3",
-   "Superstore S4D1",
-   "Superstore S4D2",
-   "Superstore S4D3",
-   "Superstore S5D1",
-   "Superstore S5D2",
-   "Superstore S5D3",
-   "Superstore S6D1",
-   "Superstore S6D2"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Superstore S1D1",
    "Superstore S1D2",
@@ -1124,7 +1113,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7808.2,
+   "used_gb": 7809.2,
    "total_gb": 11999.8,
    "pct": 65,
    "online": true
