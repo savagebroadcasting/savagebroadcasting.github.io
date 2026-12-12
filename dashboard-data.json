@@ -1,21 +1,24 @@
 {
- "generated": "2026-12-12 16:47",
- "generated_ts": 1797115652,
+ "generated": "2026-12-12 17:07",
+ "generated_ts": 1797116858,
  "stats": {
   "episodes_matches": 20725,
-  "titles_total": 521,
+  "titles_total": 522,
   "titles_by_type": {
-   "TV": 127,
+   "TV": 128,
    "Movies": 230,
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 0,
-  "discs_week": 16,
-  "discs_month": 16,
-  "discs_alltime": 1027,
-  "discs_today_list": [],
+  "discs_today": 1,
+  "discs_week": 17,
+  "discs_month": 17,
+  "discs_alltime": 1028,
+  "discs_today_list": [
+   "Dawson's Creek S1D1"
+  ],
   "discs_week_list": [
+   "Dawson's Creek S1D1",
    "Superstore S1D1",
    "Superstore S1D2",
    "Superstore S2D1",
@@ -34,6 +37,7 @@
    "Superstore S6D2"
   ],
   "discs_month_list": [
+   "Dawson's Creek S1D1",
    "Superstore S1D1",
    "Superstore S1D2",
    "Superstore S2D1",
@@ -211,6 +215,7 @@
    "Dallas S3D2",
    "Dallas S7D1",
    "Dallas S8D2A",
+   "Dawson's Creek S1D1",
    "Doug S1D1",
    "Doug S1D2",
    "Doug S1D3",
@@ -1113,7 +1118,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7784.0,
+   "used_gb": 7790.2,
    "total_gb": 11999.8,
    "pct": 65,
    "online": true
