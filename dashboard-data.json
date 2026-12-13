@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 20:08",
- "generated_ts": 1797127709,
+ "generated": "2026-12-12 20:28",
+ "generated_ts": 1797128914,
  "stats": {
   "episodes_matches": 20725,
   "titles_total": 522,
@@ -10,10 +10,10 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 8,
-  "discs_week": 24,
-  "discs_month": 24,
-  "discs_alltime": 1035,
+  "discs_today": 9,
+  "discs_week": 25,
+  "discs_month": 25,
+  "discs_alltime": 1036,
   "discs_today_list": [
    "Dawson's Creek S1D1",
    "Dawson's Creek S1D2",
@@ -22,7 +22,8 @@
    "Dawson's Creek S2D3",
    "Dawson's Creek S3D1",
    "Dawson's Creek S3D2",
-   "Dawson's Creek S3D3"
+   "Dawson's Creek S3D3",
+   "Dawson's Creek S3D4"
   ],
   "discs_week_list": [
    "Dawson's Creek S1D1",
@@ -33,6 +34,7 @@
    "Dawson's Creek S3D1",
    "Dawson's Creek S3D2",
    "Dawson's Creek S3D3",
+   "Dawson's Creek S3D4",
    "Superstore S1D1",
    "Superstore S1D2",
    "Superstore S2D1",
@@ -59,6 +61,7 @@
    "Dawson's Creek S3D1",
    "Dawson's Creek S3D2",
    "Dawson's Creek S3D3",
+   "Dawson's Creek S3D4",
    "Superstore S1D1",
    "Superstore S1D2",
    "Superstore S2D1",
@@ -244,6 +247,7 @@
    "Dawson's Creek S3D1",
    "Dawson's Creek S3D2",
    "Dawson's Creek S3D3",
+   "Dawson's Creek S3D4",
    "Doug S1D1",
    "Doug S1D2",
    "Doug S1D3",
@@ -1146,7 +1150,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7839.3,
+   "used_gb": 7845.4,
    "total_gb": 11999.8,
    "pct": 65,
    "online": true
