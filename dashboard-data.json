@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-12 23:50",
- "generated_ts": 1797141006,
+ "generated": "2026-12-13 00:10",
+ "generated_ts": 1797142211,
  "stats": {
-  "episodes_matches": 20760,
+  "episodes_matches": 20761,
   "titles_total": 522,
   "titles_by_type": {
    "TV": 128,
@@ -10,21 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 9,
+  "discs_today": 0,
   "discs_week": 25,
   "discs_month": 25,
   "discs_alltime": 1036,
-  "discs_today_list": [
-   "Dawson's Creek S1D1",
-   "Dawson's Creek S1D2",
-   "Dawson's Creek S2D1",
-   "Dawson's Creek S2D2",
-   "Dawson's Creek S2D3",
-   "Dawson's Creek S3D1",
-   "Dawson's Creek S3D2",
-   "Dawson's Creek S3D3",
-   "Dawson's Creek S3D4"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Dawson's Creek S1D1",
    "Dawson's Creek S1D2",
@@ -1119,7 +1109,7 @@
   ],
   "certified": 871,
   "certified_shows": 297,
-  "certified_estimate": 943,
+  "certified_estimate": 941,
   "cert_split": {
    "tv": {
     "certified": 864,
@@ -1129,7 +1119,7 @@
    "wrestling": {
     "certified": 7,
     "evidence": 0,
-    "total_seasons": 210
+    "total_seasons": 208
    }
   },
   "workload": {
@@ -1150,7 +1140,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7826.2,
+   "used_gb": 7828.6,
    "total_gb": 11999.8,
    "pct": 65,
    "online": true
