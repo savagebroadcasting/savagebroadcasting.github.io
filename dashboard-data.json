@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 23:09",
- "generated_ts": 1797138564,
+ "generated": "2026-12-12 23:29",
+ "generated_ts": 1797139770,
  "stats": {
   "episodes_matches": 20760,
   "titles_total": 522,
@@ -1129,7 +1129,7 @@
    "wrestling": {
     "certified": 7,
     "evidence": 0,
-    "total_seasons": 210
+    "total_seasons": 0
    }
   },
   "workload": {
