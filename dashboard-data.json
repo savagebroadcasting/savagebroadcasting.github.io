@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14 06:59",
- "generated_ts": 1797253176,
+ "generated": "2026-12-14 07:19",
+ "generated_ts": 1797254382,
  "stats": {
   "episodes_matches": 20856,
   "titles_total": 522,
@@ -10,12 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 1,
-  "discs_week": 37,
-  "discs_month": 37,
-  "discs_alltime": 1048,
+  "discs_today": 2,
+  "discs_week": 38,
+  "discs_month": 38,
+  "discs_alltime": 1049,
   "discs_today_list": [
-   "Planet of the Apes S1D1"
+   "Planet of the Apes S1D1",
+   "Planet of the Apes S1D2"
   ],
   "discs_week_list": [
    "Dawson's Creek S1D1",
@@ -39,6 +40,7 @@
    "Dawson's Creek S6D3",
    "Dawson's Creek S6D4",
    "Planet of the Apes S1D1",
+   "Planet of the Apes S1D2",
    "Superstore S1D1",
    "Superstore S1D2",
    "Superstore S2D1",
@@ -78,6 +80,7 @@
    "Dawson's Creek S6D3",
    "Dawson's Creek S6D4",
    "Planet of the Apes S1D1",
+   "Planet of the Apes S1D2",
    "Superstore S1D1",
    "Superstore S1D2",
    "Superstore S2D1",
@@ -654,6 +657,7 @@
    "OMG! Vol. 2: The Top 50 Incidents in WCW History D2",
    "OMG! Vol. 2: The Top 50 Incidents in WCW History D3",
    "Planet of the Apes S1D1",
+   "Planet of the Apes S1D2",
    "Popeye S1D1",
    "Popeye S2D1",
    "Popeye S3D1",
@@ -1178,7 +1182,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 7920.1,
+   "used_gb": 7927.0,
    "total_gb": 11999.8,
    "pct": 66,
    "online": true
