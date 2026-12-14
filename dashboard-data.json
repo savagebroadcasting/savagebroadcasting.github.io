@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13 23:57",
- "generated_ts": 1797227849,
+ "generated": "2026-12-14 00:17",
+ "generated_ts": 1797229055,
  "stats": {
   "episodes_matches": 20856,
   "titles_total": 522,
@@ -10,23 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 11,
+  "discs_today": 0,
   "discs_week": 36,
   "discs_month": 36,
   "discs_alltime": 1047,
-  "discs_today_list": [
-   "Dawson's Creek S4D1",
-   "Dawson's Creek S4D2",
-   "Dawson's Creek S4D3",
-   "Dawson's Creek S4D4",
-   "Dawson's Creek S5D1",
-   "Dawson's Creek S5D2",
-   "Dawson's Creek S5D3",
-   "Dawson's Creek S6D1",
-   "Dawson's Creek S6D2",
-   "Dawson's Creek S6D3",
-   "Dawson's Creek S6D4"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Dawson's Creek S1D1",
    "Dawson's Creek S1D2",
