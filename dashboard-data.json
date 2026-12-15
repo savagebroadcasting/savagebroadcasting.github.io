@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14 23:44",
- "generated_ts": 1797313499,
+ "generated": "2026-12-15 00:05",
+ "generated_ts": 1797314707,
  "stats": {
   "episodes_matches": 20875,
   "titles_total": 522,
@@ -10,15 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 3,
-  "discs_week": 39,
+  "discs_today": 0,
+  "discs_week": 33,
   "discs_month": 39,
   "discs_alltime": 1050,
-  "discs_today_list": [
-   "Planet of the Apes S1D1",
-   "Planet of the Apes S1D2",
-   "Planet of the Apes S1D3"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Dawson's Creek S1D1",
    "Dawson's Creek S1D2",
@@ -43,12 +39,6 @@
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3",
-   "Superstore S1D1",
-   "Superstore S1D2",
-   "Superstore S2D1",
-   "Superstore S2D2",
-   "Superstore S2D3",
-   "Superstore S3D1",
    "Superstore S3D2",
    "Superstore S3D3",
    "Superstore S4D1",
@@ -1186,7 +1176,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8032.0,
+   "used_gb": 8033.4,
    "total_gb": 11999.8,
    "pct": 67,
    "online": true
