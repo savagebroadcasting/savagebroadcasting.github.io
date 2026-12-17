@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 15:04",
- "generated_ts": 1797541497,
+ "generated": "2026-12-17 15:25",
+ "generated_ts": 1797542703,
  "stats": {
   "episodes_matches": 20897,
   "titles_total": 522,
@@ -10,12 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 1,
-  "discs_week": 25,
-  "discs_month": 41,
+  "discs_today": 2,
+  "discs_week": 26,
+  "discs_month": 42,
   "discs_alltime": 1052,
   "discs_today_list": [
-   "Gilmore Girls S7D3"
+   "Gilmore Girls S7D3",
+   "Gilmore Girls S7D6"
   ],
   "discs_week_list": [
    "Dawson's Creek S1D1",
@@ -40,6 +41,7 @@
    "Dawson's Creek S6D4",
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
+   "Gilmore Girls S7D6",
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3"
@@ -67,6 +69,7 @@
    "Dawson's Creek S6D4",
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
+   "Gilmore Girls S7D6",
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3",
@@ -1174,7 +1177,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8082.6,
+   "used_gb": 8081.0,
    "total_gb": 11999.8,
    "pct": 67,
    "online": true
