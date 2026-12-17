@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-17 17:05",
- "generated_ts": 1797548731,
+ "generated": "2026-12-17 17:25",
+ "generated_ts": 1797549937,
  "stats": {
-  "episodes_matches": 20897,
+  "episodes_matches": 20898,
   "titles_total": 522,
   "titles_by_type": {
    "TV": 128,
@@ -10,12 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 3,
-  "discs_week": 27,
-  "discs_month": 43,
-  "discs_alltime": 1053,
+  "discs_today": 4,
+  "discs_week": 28,
+  "discs_month": 44,
+  "discs_alltime": 1054,
   "discs_today_list": [
    "Gilmore Girls S7D3",
+   "Gilmore Girls S7D4",
    "Gilmore Girls S7D5",
    "Gilmore Girls S7D6"
   ],
@@ -42,6 +43,7 @@
    "Dawson's Creek S6D4",
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
+   "Gilmore Girls S7D4",
    "Gilmore Girls S7D5",
    "Gilmore Girls S7D6",
    "Planet of the Apes S1D1",
@@ -71,6 +73,7 @@
    "Dawson's Creek S6D4",
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
+   "Gilmore Girls S7D4",
    "Gilmore Girls S7D5",
    "Gilmore Girls S7D6",
    "Planet of the Apes S1D1",
@@ -409,6 +412,7 @@
    "Gilmore Girls S6D4",
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
+   "Gilmore Girls S7D4",
    "Gilmore Girls S7D5",
    "Gilmore Girls S7D6",
    "Glee S2D1",
@@ -1181,7 +1185,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8081.7,
+   "used_gb": 8079.2,
    "total_gb": 11999.8,
    "pct": 67,
    "online": true
