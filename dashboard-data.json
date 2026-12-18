@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 23:47",
- "generated_ts": 1797572850,
+ "generated": "2026-12-18 00:07",
+ "generated_ts": 1797574056,
  "stats": {
   "episodes_matches": 20902,
   "titles_total": 522,
@@ -10,16 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 4,
+  "discs_today": 0,
   "discs_week": 28,
   "discs_month": 44,
   "discs_alltime": 1054,
-  "discs_today_list": [
-   "Gilmore Girls S7D3",
-   "Gilmore Girls S7D4",
-   "Gilmore Girls S7D5",
-   "Gilmore Girls S7D6"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Dawson's Creek S1D1",
    "Dawson's Creek S1D2",
