@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20 08:52",
- "generated_ts": 1797778341,
+ "generated": "2026-12-20 09:12",
+ "generated_ts": 1797779547,
  "stats": {
   "episodes_matches": 20926,
   "titles_total": 522,
@@ -1162,33 +1162,23 @@
   },
   "disc_age": {
    "alarm": 0,
-   "warn": 5,
+   "warn": 3,
    "ok": 0,
-   "generated": "2026-12-19 09:00",
+   "generated": "2026-12-20 09:00",
    "oldest": [
     {
      "tag": "WARN",
-     "days": 5,
+     "days": 6,
      "name": "SEC_FOOTBALL"
     },
     {
      "tag": "WARN",
-     "days": 5,
-     "name": "HITCHCOCK_V6"
-    },
-    {
-     "tag": "WARN",
-     "days": 5,
-     "name": "HITCHCOCK_V5"
-    },
-    {
-     "tag": "WARN",
-     "days": 5,
+     "days": 6,
      "name": "HITCHCOCK_BONUS"
     },
     {
      "tag": "WARN",
-     "days": 5,
+     "days": 6,
      "name": "DAWSONS_CREEK_BONUS"
     }
    ]
