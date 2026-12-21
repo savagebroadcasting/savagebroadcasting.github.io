@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 08:19",
- "generated_ts": 1797862754,
+ "generated": "2026-12-21 08:39",
+ "generated_ts": 1797863960,
  "stats": {
   "episodes_matches": 20930,
   "titles_total": 522,
@@ -10,12 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 1,
-  "discs_week": 9,
-  "discs_month": 45,
-  "discs_alltime": 1055,
+  "discs_today": 2,
+  "discs_week": 10,
+  "discs_month": 46,
+  "discs_alltime": 1056,
   "discs_today_list": [
-   "Hogan Knows Best S1D1"
+   "Hogan Knows Best S1D1",
+   "Hogan Knows Best S2D1"
   ],
   "discs_week_list": [
    "Gilmore Girls S7D1",
@@ -24,6 +25,7 @@
    "Gilmore Girls S7D5",
    "Gilmore Girls S7D6",
    "Hogan Knows Best S1D1",
+   "Hogan Knows Best S2D1",
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3"
@@ -55,6 +57,7 @@
    "Gilmore Girls S7D5",
    "Gilmore Girls S7D6",
    "Hogan Knows Best S1D1",
+   "Hogan Knows Best S2D1",
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3",
@@ -458,6 +461,7 @@
    "Hitman Hart: Wrestling with Shadows D1",
    "Hitman Hart: Wrestling with Shadows D2",
    "Hogan Knows Best S1D1",
+   "Hogan Knows Best S2D1",
    "Hollywood Hulk Hogan: Hulk Still Rules D1",
    "Hollywood Hulk Hogan: Hulk Still Rules D2",
    "Home Improvement S1D1",
@@ -1181,7 +1185,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8104.4,
+   "used_gb": 8105.4,
    "total_gb": 11999.8,
    "pct": 68,
    "online": true
