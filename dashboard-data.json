@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-21 08:59",
- "generated_ts": 1797865166,
+ "generated": "2026-12-21 09:19",
+ "generated_ts": 1797866372,
  "stats": {
-  "episodes_matches": 20931,
+  "episodes_matches": 20936,
   "titles_total": 522,
   "titles_by_type": {
    "TV": 128,
@@ -10,13 +10,14 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 2,
-  "discs_week": 10,
-  "discs_month": 46,
-  "discs_alltime": 1056,
+  "discs_today": 3,
+  "discs_week": 11,
+  "discs_month": 47,
+  "discs_alltime": 1057,
   "discs_today_list": [
    "Hogan Knows Best S1D1",
-   "Hogan Knows Best S2D1"
+   "Hogan Knows Best S2D1",
+   "Hogan Knows Best S2D2"
   ],
   "discs_week_list": [
    "Gilmore Girls S7D1",
@@ -26,6 +27,7 @@
    "Gilmore Girls S7D6",
    "Hogan Knows Best S1D1",
    "Hogan Knows Best S2D1",
+   "Hogan Knows Best S2D2",
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3"
@@ -58,6 +60,7 @@
    "Gilmore Girls S7D6",
    "Hogan Knows Best S1D1",
    "Hogan Knows Best S2D1",
+   "Hogan Knows Best S2D2",
    "Planet of the Apes S1D1",
    "Planet of the Apes S1D2",
    "Planet of the Apes S1D3",
@@ -462,6 +465,7 @@
    "Hitman Hart: Wrestling with Shadows D2",
    "Hogan Knows Best S1D1",
    "Hogan Knows Best S2D1",
+   "Hogan Knows Best S2D2",
    "Hollywood Hulk Hogan: Hulk Still Rules D1",
    "Hollywood Hulk Hogan: Hulk Still Rules D2",
    "Home Improvement S1D1",
@@ -1159,24 +1163,24 @@
    "note": "22 items Claude can work now \u00b7 12 waiting on you (discs to rip + gaps)"
   },
   "disc_age": {
-   "alarm": 0,
-   "warn": 3,
-   "ok": 0,
-   "generated": "2026-12-20 09:00",
+   "alarm": 3,
+   "warn": 0,
+   "ok": 3,
+   "generated": "2026-12-21 09:00",
    "oldest": [
     {
-     "tag": "WARN",
-     "days": 6,
+     "tag": "ALARM",
+     "days": 7,
      "name": "SEC_FOOTBALL"
     },
     {
-     "tag": "WARN",
-     "days": 6,
+     "tag": "ALARM",
+     "days": 7,
      "name": "HITCHCOCK_BONUS"
     },
     {
-     "tag": "WARN",
-     "days": 6,
+     "tag": "ALARM",
+     "days": 7,
      "name": "DAWSONS_CREEK_BONUS"
     }
    ]
@@ -1185,7 +1189,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8111.7,
+   "used_gb": 8115.8,
    "total_gb": 11999.8,
    "pct": 68,
    "online": true
