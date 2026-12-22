@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22 08:46",
- "generated_ts": 1797950819,
+ "generated": "2026-12-22 09:07",
+ "generated_ts": 1797952027,
  "stats": {
   "episodes_matches": 20992,
   "titles_total": 522,
@@ -1143,13 +1143,13 @@
    "Who Killed WCW? D2",
    "nWo: Back in Black D1"
   ],
-  "certified": 880,
+  "certified": 881,
   "certified_shows": 300,
   "certified_estimate": 951,
   "cert_split": {
    "tv": {
-    "certified": 873,
-    "evidence": 1,
+    "certified": 874,
+    "evidence": 0,
     "total_seasons": 743
    },
    "wrestling": {
@@ -1168,22 +1168,22 @@
   "disc_age": {
    "alarm": 3,
    "warn": 0,
-   "ok": 3,
-   "generated": "2026-12-21 09:00",
+   "ok": 1,
+   "generated": "2026-12-22 09:00",
    "oldest": [
     {
      "tag": "ALARM",
-     "days": 7,
+     "days": 8,
      "name": "SEC_FOOTBALL"
     },
     {
      "tag": "ALARM",
-     "days": 7,
+     "days": 8,
      "name": "HITCHCOCK_BONUS"
     },
     {
      "tag": "ALARM",
-     "days": 7,
+     "days": 8,
      "name": "DAWSONS_CREEK_BONUS"
     }
    ]
@@ -1192,7 +1192,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8103.1,
+   "used_gb": 8106.8,
    "total_gb": 11999.8,
    "pct": 68,
    "online": true
