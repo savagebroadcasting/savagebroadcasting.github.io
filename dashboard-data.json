@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22 08:26",
- "generated_ts": 1797949609,
+ "generated": "2026-12-22 08:46",
+ "generated_ts": 1797950819,
  "stats": {
-  "episodes_matches": 20986,
+  "episodes_matches": 20992,
   "titles_total": 522,
   "titles_by_type": {
    "TV": 128,
@@ -10,11 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 0,
-  "discs_week": 10,
-  "discs_month": 49,
+  "discs_today": 1,
+  "discs_week": 11,
+  "discs_month": 50,
   "discs_alltime": 1059,
-  "discs_today_list": [],
+  "discs_today_list": [
+   "The Fresh Prince of Bel-Air S3D2"
+  ],
   "discs_week_list": [
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
@@ -25,7 +27,8 @@
    "Hogan Knows Best S2D1",
    "Hogan Knows Best S2D2",
    "Hogan Knows Best S3D1",
-   "Hogan Knows Best S3D2"
+   "Hogan Knows Best S3D2",
+   "The Fresh Prince of Bel-Air S3D2"
   ],
   "discs_month_list": [
    "Dawson's Creek S1D1",
@@ -76,7 +79,8 @@
    "Superstore S5D2",
    "Superstore S5D3",
    "Superstore S6D1",
-   "Superstore S6D2"
+   "Superstore S6D2",
+   "The Fresh Prince of Bel-Air S3D2"
   ],
   "discs_alltime_list": [
    "100 Cartoon Classics S1D1",
@@ -1139,13 +1143,13 @@
    "Who Killed WCW? D2",
    "nWo: Back in Black D1"
   ],
-  "certified": 878,
-  "certified_shows": 299,
+  "certified": 880,
+  "certified_shows": 300,
   "certified_estimate": 951,
   "cert_split": {
    "tv": {
-    "certified": 871,
-    "evidence": 0,
+    "certified": 873,
+    "evidence": 1,
     "total_seasons": 743
    },
    "wrestling": {
@@ -1188,7 +1192,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8118.7,
+   "used_gb": 8103.1,
    "total_gb": 11999.8,
    "pct": 68,
    "online": true
