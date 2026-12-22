@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22 09:27",
- "generated_ts": 1797953236,
+ "generated": "2026-12-22 09:47",
+ "generated_ts": 1797954441,
  "stats": {
   "episodes_matches": 20992,
   "titles_total": 522,
@@ -1143,12 +1143,12 @@
    "Who Killed WCW? D2",
    "nWo: Back in Black D1"
   ],
-  "certified": 881,
+  "certified": 882,
   "certified_shows": 300,
   "certified_estimate": 951,
   "cert_split": {
    "tv": {
-    "certified": 874,
+    "certified": 875,
     "evidence": 0,
     "total_seasons": 743
    },
