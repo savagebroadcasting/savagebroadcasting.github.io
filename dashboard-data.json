@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 23:43",
- "generated_ts": 1797918234,
+ "generated": "2026-12-22 00:04",
+ "generated_ts": 1797919440,
  "stats": {
   "episodes_matches": 20958,
   "titles_total": 522,
@@ -10,17 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 5,
-  "discs_week": 13,
+  "discs_today": 0,
+  "discs_week": 10,
   "discs_month": 49,
   "discs_alltime": 1059,
-  "discs_today_list": [
-   "Hogan Knows Best S1D1",
-   "Hogan Knows Best S2D1",
-   "Hogan Knows Best S2D2",
-   "Hogan Knows Best S3D1",
-   "Hogan Knows Best S3D2"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
@@ -31,10 +25,7 @@
    "Hogan Knows Best S2D1",
    "Hogan Knows Best S2D2",
    "Hogan Knows Best S3D1",
-   "Hogan Knows Best S3D2",
-   "Planet of the Apes S1D1",
-   "Planet of the Apes S1D2",
-   "Planet of the Apes S1D3"
+   "Hogan Knows Best S3D2"
   ],
   "discs_month_list": [
    "Dawson's Creek S1D1",
