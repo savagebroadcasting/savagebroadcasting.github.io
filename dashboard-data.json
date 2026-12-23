@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22 23:52",
- "generated_ts": 1798005132,
+ "generated": "2026-12-23 00:12",
+ "generated_ts": 1798006338,
  "stats": {
-  "episodes_matches": 21083,
+  "episodes_matches": 21089,
   "titles_total": 522,
   "titles_by_type": {
    "TV": 128,
@@ -10,14 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 2,
+  "discs_today": 0,
   "discs_week": 12,
   "discs_month": 51,
   "discs_alltime": 1060,
-  "discs_today_list": [
-   "Pee-wee's Playhouse S1D4",
-   "The Fresh Prince of Bel-Air S3D2"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
@@ -1196,7 +1193,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8320.6,
+   "used_gb": 8337.2,
    "total_gb": 11999.8,
    "pct": 69,
    "online": true
