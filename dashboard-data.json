@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 08:43",
- "generated_ts": 1798036999,
+ "generated": "2026-12-23 09:03",
+ "generated_ts": 1798038205,
  "stats": {
   "episodes_matches": 21172,
   "titles_total": 522,
@@ -1167,27 +1167,11 @@
    "note": "22 items Claude can work now \u00b7 12 waiting on you (discs to rip + gaps)"
   },
   "disc_age": {
-   "alarm": 3,
+   "alarm": 0,
    "warn": 0,
-   "ok": 1,
-   "generated": "2026-12-22 09:00",
-   "oldest": [
-    {
-     "tag": "ALARM",
-     "days": 8,
-     "name": "SEC_FOOTBALL"
-    },
-    {
-     "tag": "ALARM",
-     "days": 8,
-     "name": "HITCHCOCK_BONUS"
-    },
-    {
-     "tag": "ALARM",
-     "days": 8,
-     "name": "DAWSONS_CREEK_BONUS"
-    }
-   ]
+   "ok": 0,
+   "generated": "2026-12-23 09:00",
+   "oldest": []
   }
  },
  "drives": [
