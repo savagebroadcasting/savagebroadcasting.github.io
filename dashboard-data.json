@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 23:42",
- "generated_ts": 1798090928,
+ "generated": "2026-12-24 00:02",
+ "generated_ts": 1798092144,
  "stats": {
   "episodes_matches": 21178,
   "titles_total": 522,
@@ -11,12 +11,11 @@
    "Blu-ray": 48
   },
   "discs_today": 0,
-  "discs_week": 12,
+  "discs_week": 11,
   "discs_month": 51,
   "discs_alltime": 1060,
   "discs_today_list": [],
   "discs_week_list": [
-   "Gilmore Girls S7D1",
    "Gilmore Girls S7D3",
    "Gilmore Girls S7D4",
    "Gilmore Girls S7D5",
