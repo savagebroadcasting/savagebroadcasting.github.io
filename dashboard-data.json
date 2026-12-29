@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28 23:49",
- "generated_ts": 1798523387,
+ "generated": "2026-12-29 00:09",
+ "generated_ts": 1798524593,
  "stats": {
   "episodes_matches": 21977,
   "titles_total": 522,
@@ -10,20 +10,13 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 1,
-  "discs_week": 8,
+  "discs_today": 0,
+  "discs_week": 3,
   "discs_month": 52,
   "discs_alltime": 1060,
-  "discs_today_list": [
-   "Beverly Hills, 90210 S3D8"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Beverly Hills, 90210 S3D8",
-   "Hogan Knows Best S1D1",
-   "Hogan Knows Best S2D1",
-   "Hogan Knows Best S2D2",
-   "Hogan Knows Best S3D1",
-   "Hogan Knows Best S3D2",
    "Pee-wee's Playhouse S1D4",
    "The Fresh Prince of Bel-Air S3D2"
   ],
