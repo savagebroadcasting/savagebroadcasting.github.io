@@ -1,22 +1,25 @@
 {
- "generated": "2026-12-30 14:37",
- "generated_ts": 1798663067,
+ "generated": "2026-12-30 14:57",
+ "generated_ts": 1798664272,
  "stats": {
   "episodes_matches": 21996,
-  "titles_total": 522,
+  "titles_total": 523,
   "titles_by_type": {
-   "TV": 128,
+   "TV": 129,
    "Movies": 230,
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 0,
-  "discs_week": 1,
-  "discs_month": 52,
-  "discs_alltime": 1060,
-  "discs_today_list": [],
+  "discs_today": 1,
+  "discs_week": 2,
+  "discs_month": 53,
+  "discs_alltime": 1061,
+  "discs_today_list": [
+   "Westworld S1D1"
+  ],
   "discs_week_list": [
-   "Beverly Hills, 90210 S3D8"
+   "Beverly Hills, 90210 S3D8",
+   "Westworld S1D1"
   ],
   "discs_month_list": [
    "Beverly Hills, 90210 S3D8",
@@ -70,7 +73,8 @@
    "Superstore S5D3",
    "Superstore S6D1",
    "Superstore S6D2",
-   "The Fresh Prince of Bel-Air S3D2"
+   "The Fresh Prince of Bel-Air S3D2",
+   "Westworld S1D1"
   ],
   "discs_alltime_list": [
    "100 Cartoon Classics S1D1",
@@ -1130,6 +1134,7 @@
    "WWE: Wrestling's Highest Flyers D2",
    "WWE: Wrestling's Highest Flyers D3",
    "WWF Hardcore D1",
+   "Westworld S1D1",
    "Who Killed WCW? D1",
    "Who Killed WCW? D2",
    "nWo: Back in Black D1"
@@ -1167,7 +1172,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8270.4,
+   "used_gb": 8272.1,
    "total_gb": 11999.8,
    "pct": 69,
    "online": true
