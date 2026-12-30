@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30 06:15",
- "generated_ts": 1798632931,
+ "generated": "2026-12-30 06:35",
+ "generated_ts": 1798634137,
  "stats": {
-  "episodes_matches": 21983,
+  "episodes_matches": 21988,
   "titles_total": 522,
   "titles_by_type": {
    "TV": 128,
@@ -1167,7 +1167,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8268.7,
+   "used_gb": 8268.9,
    "total_gb": 11999.8,
    "pct": 69,
    "online": true
