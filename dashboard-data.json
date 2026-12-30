@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 23:53",
- "generated_ts": 1798610023,
+ "generated": "2026-12-30 00:13",
+ "generated_ts": 1798611228,
  "stats": {
   "episodes_matches": 21989,
   "titles_total": 522,
@@ -11,14 +11,12 @@
    "Blu-ray": 48
   },
   "discs_today": 0,
-  "discs_week": 3,
+  "discs_week": 1,
   "discs_month": 52,
   "discs_alltime": 1060,
   "discs_today_list": [],
   "discs_week_list": [
-   "Beverly Hills, 90210 S3D8",
-   "Pee-wee's Playhouse S1D4",
-   "The Fresh Prince of Bel-Air S3D2"
+   "Beverly Hills, 90210 S3D8"
   ],
   "discs_month_list": [
    "Beverly Hills, 90210 S3D8",
