@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 14:07",
- "generated_ts": 1798747635,
+ "generated": "2026-12-31 14:27",
+ "generated_ts": 1798748851,
  "stats": {
   "episodes_matches": 22046,
   "titles_total": 523,
@@ -10,13 +10,14 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 2,
+  "discs_today": 3,
   "discs_week": 13,
   "discs_month": 64,
   "discs_alltime": 1072,
   "discs_today_list": [
    "Westworld S1D1",
-   "Westworld S1D2"
+   "Westworld S1D2",
+   "Westworld S1D3"
   ],
   "discs_week_list": [
    "Beverly Hills, 90210 S3D8",
@@ -1206,7 +1207,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8304.2,
+   "used_gb": 8308.8,
    "total_gb": 11999.8,
    "pct": 69,
    "online": true
