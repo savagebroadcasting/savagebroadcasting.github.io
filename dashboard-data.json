@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-30 23:40",
- "generated_ts": 1798695614,
+ "generated": "2026-12-31 00:00",
+ "generated_ts": 1798696819,
  "stats": {
-  "episodes_matches": 21999,
+  "episodes_matches": 22000,
   "titles_total": 523,
   "titles_by_type": {
    "TV": 129,
@@ -10,23 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 11,
-  "discs_week": 12,
-  "discs_month": 63,
-  "discs_alltime": 1071,
-  "discs_today_list": [
-   "Westworld S1D1",
-   "Westworld S1D2",
-   "Westworld S1D3",
-   "Westworld S2D1",
-   "Westworld S2D2",
-   "Westworld S2D3",
-   "Westworld S3D1",
-   "Westworld S3D2",
-   "Westworld S3D3",
-   "Westworld S4D1",
-   "Westworld S4D2"
-  ],
+  "discs_today": 0,
+  "discs_week": 13,
+  "discs_month": 64,
+  "discs_alltime": 1072,
+  "discs_today_list": [],
   "discs_week_list": [
    "Beverly Hills, 90210 S3D8",
    "Westworld S1D1",
@@ -39,7 +27,8 @@
    "Westworld S3D2",
    "Westworld S3D3",
    "Westworld S4D1",
-   "Westworld S4D2"
+   "Westworld S4D2",
+   "Westworld S4D3"
   ],
   "discs_month_list": [
    "Beverly Hills, 90210 S3D8",
@@ -104,7 +93,8 @@
    "Westworld S3D2",
    "Westworld S3D3",
    "Westworld S4D1",
-   "Westworld S4D2"
+   "Westworld S4D2",
+   "Westworld S4D3"
   ],
   "discs_alltime_list": [
    "100 Cartoon Classics S1D1",
@@ -1175,6 +1165,7 @@
    "Westworld S3D3",
    "Westworld S4D1",
    "Westworld S4D2",
+   "Westworld S4D3",
    "Who Killed WCW? D1",
    "Who Killed WCW? D2",
    "nWo: Back in Black D1"
@@ -1212,7 +1203,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8311.9,
+   "used_gb": 8315.2,
    "total_gb": 11999.8,
    "pct": 69,
    "online": true
