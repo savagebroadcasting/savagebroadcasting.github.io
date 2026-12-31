@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31 08:43",
- "generated_ts": 1798728211,
+ "generated": "2026-12-31 09:03",
+ "generated_ts": 1798729421,
  "stats": {
-  "episodes_matches": 22026,
+  "episodes_matches": 22028,
   "titles_total": 523,
   "titles_by_type": {
    "TV": 129,
@@ -1195,15 +1195,15 @@
   "disc_age": {
    "alarm": 0,
    "warn": 0,
-   "ok": 0,
-   "generated": "2026-12-30 09:00",
+   "ok": 8,
+   "generated": "2026-12-31 09:00",
    "oldest": []
   }
  },
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8319.4,
+   "used_gb": 8320.5,
    "total_gb": 11999.8,
    "pct": 69,
    "online": true
