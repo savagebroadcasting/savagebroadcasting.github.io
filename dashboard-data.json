@@ -1,8 +1,8 @@
 {
- "generated": "2027-01-01 18:40",
- "generated_ts": 1798850407,
+ "generated": "2027-01-01 19:00",
+ "generated_ts": 1798851613,
  "stats": {
-  "episodes_matches": 22119,
+  "episodes_matches": 22133,
   "titles_total": 523,
   "titles_by_type": {
    "TV": 129,
@@ -1113,7 +1113,7 @@
   ],
   "certified": 888,
   "certified_shows": 302,
-  "certified_estimate": 998,
+  "certified_estimate": 999,
   "cert_split": {
    "tv": {
     "certified": 880,
@@ -1123,7 +1123,7 @@
    "wrestling": {
     "certified": 8,
     "evidence": 0,
-    "total_seasons": 237
+    "total_seasons": 238
    }
   },
   "workload": {
@@ -1144,7 +1144,7 @@
  "drives": [
   {
    "label": "12TB (library)",
-   "used_gb": 8407.2,
+   "used_gb": 8408.9,
    "total_gb": 11999.8,
    "pct": 70,
    "online": true
