@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01 23:41",
- "generated_ts": 1798868495,
+ "generated": "2027-01-02 00:01",
+ "generated_ts": 1798869701,
  "stats": {
   "episodes_matches": 22134,
   "titles_total": 523,
@@ -10,13 +10,11 @@
    "Wrestling": 116,
    "Blu-ray": 48
   },
-  "discs_today": 1,
+  "discs_today": 0,
   "discs_week": 14,
   "discs_month": 1,
   "discs_alltime": 1073,
-  "discs_today_list": [
-   "Glee S3D2"
-  ],
+  "discs_today_list": [],
   "discs_week_list": [
    "Beverly Hills, 90210 S3D8",
    "Glee S3D2",
